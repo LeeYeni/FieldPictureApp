@@ -1,0 +1,1 @@
+from src.schemas.location_schema import LocationRequest, LocationResponse
